@@ -62,7 +62,7 @@ Uso **100 000 trayectorias**, **1000 subintervalos** y **semilla 42**.
 
 ### 7. Ecuación de Black–Scholes
 
-En este cuaderno transformo la ecuación de Black–Scholes en la ecuación del calor y utilizo la fórmula de Green para calcular el precio de una opción europea de compra. Desarrollo los cambios de variable con SymPy y comparo el precio obtenido con la fórmula final y con la integral. Incluyo la curva del precio de la opción frente al precio de la acción y las áreas de la normal estándar correspondientes a N(d₁) y N(d₂). También comparo la distribución simulada del precio al vencimiento con su densidad analítica y el precio estimado por Monte Carlo con la solución analítica, usando 100 000 simulaciones y semilla 42.
+En este cuaderno transformo la ecuación de Black–Scholes en la ecuación del calor y utilizo la fórmula de Green para calcular el precio de una opción europea de compra. Desarrollo los cambios de variable con SymPy y comparo el precio obtenido con la fórmula final y con la integral. Integro en el ejercicio de IBM una figura con la comparación de la solución analítica frente a la simulada y la distribución de las simulaciones, usando 100 000 realizaciones y semilla 42.
 
 - [Ver el notebook en GitHub](notebooks/actividad_04.ipynb).
 - [Abrir el notebook en Google Colab](https://colab.research.google.com/github/Mar9718/Simulacion-II/blob/main/notebooks/actividad_04.ipynb).
