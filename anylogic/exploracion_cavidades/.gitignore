@@ -1,5 +1,5 @@
-# Resultados de nuevas sesiones y archivos generados al abrir el modelo.
-modelo_anylogic/resultados/
+# Archivos de trabajo generados al reproducir la entrega.
+**/resultados/
 **/.metadata/
 **/.settings/
 **/classes/

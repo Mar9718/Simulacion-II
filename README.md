@@ -73,16 +73,11 @@ Para el ejercicio de IBM uso **precio actual 58.5**, **precio de ejercicio 60**,
 
 ### Exploración y estimación de cavidades
 
-Se presenta una exploradora que realiza dos visitas a cada cavidad, registra los encuentros con su primer recorrido y estima el área mediante sus longitudes y ese conteo. El modelo incluye vistas en planta y en 3D, entradas designadas, generación de nuevos pares y exportación de resultados.
+La entrega de Simulación II incluye el modelo con 50 pares por reparto, el informe del corte inicial y una gráfica de coincidencia espacial entre visitas.
 
-- [Reporte de avance, método, gráficas y datos](anylogic/exploracion_cavidades/README.md).
-- [Carpeta del modelo para abrir en AnyLogic](anylogic/exploracion_cavidades/modelo_anylogic/).
-- [Descargar el proyecto de AnyLogic para revisión](anylogic/exploracion_cavidades/entrega/Proyecto_AnyLogic.zip).
-- [Informe de avance en PDF](anylogic/exploracion_cavidades/documentos/Avance_2026-11-26.pdf).
-
-La versión actual utiliza **AnyLogic 8.9.10 PLE**, cavidades de **875 y 1750 mm²** y **5000 mm por cavidad**, con repartos **25/75** y **50/50**. El conjunto inicial conserva **cinco pares por reparto**: se obtuvieron **4/5** y **3/5 aciertos**, respectivamente. El reporte separa ese conjunto de los pares añadidos después y del antecedente con 1000 mm e inicio interior. Son resultados exploratorios: el cambio de distancia también cambia el lugar de inicio y no demuestra la superioridad general de un reparto.
-
-Para revisar el proyecto se descarga la carpeta o el archivo ZIP, se abre `Exploradora3D_Interactivo.alp` y se ejecuta `Simulation`. Las instrucciones y las condiciones de uso de AnyLogic acompañan al modelo. La entrega corresponde a una actividad docente de Simulación II.
+- [Entrega de AnyLogic, datos y gráfica](anylogic/exploracion_cavidades/README.md).
+- [Descargar el proyecto de AnyLogic](anylogic/exploracion_cavidades/entrega/Proyecto_AnyLogic.zip).
+- [Informe de avance en PDF](anylogic/exploracion_cavidades/documentos/Informe_AnyLogic.pdf).
 
 ## Ejecución
 
