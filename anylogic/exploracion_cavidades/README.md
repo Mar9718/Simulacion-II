@@ -16,6 +16,14 @@ El [informe en PDF](documentos/Informe_AnyLogic.pdf) presenta el diseño, los re
 
 Las cifras proceden de los archivos exportados por **AnyLogic 8.9.10 PLE** en la sesión `interactivo_10582431050241083962`, corte `0000` de la versión Reporte50 (B16). La copia incluida en el ZIP incorpora la redacción vigente de la pregunta. Los resultados describen ese lote y las reglas de movimiento usadas.
 
+## Capturas de la simulación
+
+El PDF incluye un anexo con la ventana completa de AnyLogic. Las capturas conservan las vistas en planta y en 3D, los controles, las estadísticas y las tres gráficas. Los pies identifican el corte de demostración y el corte que respalda el análisis.
+
+- [Reparto 25/75 · recorridos completos](capturas/ventana_25_75.png).
+- [Reparto 50/50 · recorridos completos](capturas/ventana_50_50.png).
+- [Reparto 50/50 · reproducción de la visita 1](capturas/ventana_reproduccion.png).
+
 ## Coincidencia espacial
 
 La figura relaciona, para cada par, la diferencia de coincidencia espacial entre las visitas con la diferencia de encuentros entre la cavidad pequeña y la grande. Es un diagnóstico descriptivo del corte.
