@@ -79,6 +79,14 @@ La entrega de Simulación II incluye el modelo con 50 pares por reparto, el info
 - [Descargar el proyecto de AnyLogic](anylogic/exploracion_cavidades/entrega/Proyecto_AnyLogic.zip).
 - [Informe de avance en PDF](anylogic/exploracion_cavidades/documentos/Informe_AnyLogic.pdf).
 
+#### Serie de 500 pares por reparto
+
+Se comparan los repartos 25/75 y 50/50 con una distancia total de 5 000 mm por cavidad. La entrega incluye el modelo editable, el informe con la comprobación matemática y la animación 3D.
+
+- [Consultar la entrega y las instrucciones](anylogic/exploracion_cavidades_serie_500/README.md).
+- [Descargar el proyecto completo](anylogic/exploracion_cavidades_serie_500/ENTREGA_ANYLOGIC_SERIE500.zip).
+- [Consultar el informe en PDF](anylogic/exploracion_cavidades_serie_500/Informe_AnyLogic.pdf).
+
 ## Ejecución
 
 Trabajo con **Python y NumPy**. Para las gráficas de Metropolis-Hastings en dos dimensiones uso **Pillow**; en la caminata sobre el grafo uso **Matplotlib** y calculo las combinaciones con **SciPy**.
