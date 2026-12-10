@@ -69,6 +69,15 @@ En este cuaderno transformo la ecuación de Black–Scholes en la ecuación del 
 
 Para el ejercicio de IBM uso **precio actual 58.5**, **precio de ejercicio 60**, **volatilidad anual 0.29**, **tasa de interés anual 0.04** y **0.3 años hasta el vencimiento**. La acción no paga dividendos. Obtengo un precio de **3.34886389501**, aproximadamente **3.35 unidades monetarias**; la fórmula y la integral coinciden a la precisión mostrada.
 
+### 8. Comparación de métodos para la ecuación de Black–Scholes
+
+Valúo una opción europea de compra sobre IBM y tomo la fórmula de Black–Scholes como referencia. Programo en Numba los esquemas de diferencias finitas explícito, implícito y Crank–Nicolson. Comparo sus errores con los de Monte Carlo directo, Monte Carlo con variables antitéticas y Euler–Maruyama.
+
+- [Ver el notebook en GitHub](notebooks/Black_Scholes_comparacion_metodos.ipynb).
+- [Abrir el notebook en Google Colab](https://colab.research.google.com/github/Mar9718/Simulacion-II/blob/main/notebooks/Black_Scholes_comparacion_metodos.ipynb).
+
+La prima analítica es de **3.348864 u.m.** Con **100 000 pagos por método**, los pares antitéticos redujeron en **34.45 %** la varianza estimada de la media respecto a Monte Carlo directo. Uso las gráficas de refinamiento y de trayectorias para explicar cuándo conviene cada método.
+
 ## Modelos en AnyLogic
 
 ### Exploración y estimación de cavidades
@@ -101,6 +110,13 @@ python -m jupyterlab
 ```
 
 Abro `notebooks/actividad_04.ipynb` y ejecuto las celdas de arriba hacia abajo desde un kernel limpio. El cuaderno incluye los datos y las salidas del cálculo. La ejecución completa se comprobó en el entorno local; la ejecución en Colab no se ha verificado.
+
+Para la comparación de métodos de Black–Scholes uso **Python 3.12**. El cuaderno incluye los parámetros, las semillas y las versiones de las bibliotecas. Desde la raíz del repositorio, en un entorno virtual activo, lo abro con JupyterLab.
+
+```bash
+python -m pip install jupyterlab ipython numpy scipy pandas matplotlib numba
+python -m jupyterlab notebooks/Black_Scholes_comparacion_metodos.ipynb
+```
 
 En el SIR con Metropolis-Hastings uso **SciPy** para resolver las ecuaciones, **pandas** para las tablas y **Matplotlib** para las gráficas.
 
